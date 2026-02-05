@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Gửi em</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    .box {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 30px;
+      border-radius: 16px;
+      max-width: 420px;
+      box-shadow: 0 0 30px rgba(0,0,0,0.4);
+      animation: fadeIn 2s ease;
+    }
+
+    h1 {
+      margin-bottom: 15px;
+      font-size: 28px;
+    }
+
+    p {
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      background: #ff6b81;
+      color: white;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #ff4757;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">
+    <h1>Gửi em 🌙</h1>
+    <p>
+      Có những điều anh không nói ra,<br>
+      không phải vì không nghĩ đến,<br>
+      mà vì sợ làm em bận lòng.
+    </p>
+    <p>
+      Chỉ mong một ngày nào đó,<br>
+      em đọc được những dòng này<br>
+      và mỉm cười… thế là đủ rồi.
+    </p>
+
+    <button onclick="alert('Anh vẫn ở đây 🌸')">
+      Bấm thử đi
+    </button>
+  </div>
+</body>
+</html>
